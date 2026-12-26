@@ -1,6 +1,6 @@
 
 
-                                                   # 🎄 Advent of Code 2026
+   # 🎄 Advent of Code 2026
 
 <p align="center"> <img src="assets/advent-icon.jpg" alt="Advent of Code" width="400"> </p>
 
