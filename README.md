@@ -6,14 +6,14 @@ I earned 16 stars across Days 1–8. This repository collects my implementations
 
 | Day | Main concept                            | Source notes                                         |
 | --- | --------------------------------------- | ---------------------------------------------------- |
-| 1   | Original solution pending               |                                                      |
+| 1   | Original solution pending               |            My own implementation                     |
 | 2   | Modular arithmetic, greedy selection    | Reconstructed from my snippets and accepted approach |
-| 3   | Grid enumeration, vector rotation, sets |                                                      |
-| 4   | Periodic patterns, modular slots        |                                                      |
-| 5   | BFS, implicit graphs                    |                                                      |
-| 6   | BFS distances, grid orientation         |                                                      |
-| 7   | Dependency resolution, linear equations |                                                      |
-| 8   | Binary search, implicit strings         |                                                      |
+| 3   | Grid enumeration, vector rotation, sets |            My own implementation                     |
+| 4   | Periodic patterns, modular slots        |            My own implementation                     |
+| 5   | BFS, implicit graphs                    |            My own implementation                     |
+| 6   | BFS distances, grid orientation         |            My own implementation                     |
+| 7   | Dependency resolution, linear equations |            My own implementation                     |
+| 8   | Binary search, implicit strings         |            My own implementation                     |
 
 ## Run locally
 
