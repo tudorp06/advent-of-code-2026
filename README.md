@@ -2,7 +2,7 @@
 
    # 🎄 Advent of Code 2026
 
-<p align="center"> <img src="assets/advent-icon.jpg" alt="Advent of Code" width="400"> </p>
+<p align="center"> <img src="assets/advent-icon.jpg" alt="Advent of Code" width="550"> </p>
 
 hi, these are all my implementations for the days that I have completed so far for this beautiful Christmas contest: Advent of Code 2026. it's my return to hands-on programming and algorithmic problem-solving in Python.
 
